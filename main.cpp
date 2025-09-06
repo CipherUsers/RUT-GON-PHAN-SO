@@ -6,7 +6,7 @@
 using namespace std;
 
 
-int main() 
+int main() {
     string tu_so, mau_so;
     bool flag;
     do {
@@ -40,3 +40,4 @@ int main()
     cout << "Phan so sau rut gon: " << stoi(tu_so) / ucln << " / " << stoi(mau_so) / ucln << endl;
     return 0;
 }
+
